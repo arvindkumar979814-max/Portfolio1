@@ -388,3 +388,19 @@ section {
         margin-bottom: 1rem;
     }
 }
+
+
+
+body {
+  margin: 0;
+  height: 100vh;
+  background: linear-gradient(-45deg, #a80976, #0a0a7c, #448c30, #e00ed2);
+  background-size: 400% 400%;
+  animation: gradientBG 8s ease infinite;
+}
+
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
